@@ -1,107 +1,53 @@
 {
   "metadata": {
-    "last_updated": "2026-12-24T13:09:39.078859+09:00",
+    "last_updated": "2026-12-25T12:53:51.557796+09:00",
     "half_life_days": 14.0,
     "total_timeline_records": 214,
     "top_emerging_keywords": []
   },
   "hooks": {
-    "BEAUTY": [
+    "SHOES": [
       {
-        "hook": "올영 세일 때도 이 가격은 안 나왔으니 정가 주지 마세요 💄",
-        "weight": 0.8,
-        "source": "seed_baseline"
-      },
-      {
-        "hook": "야외 러닝이나 운동하고 자외선에 지친 피부 진정시킬 타이밍 🧴",
+        "hook": "제발 브랜드 러닝화 정가 10만원씩 다 주고 사지 마세요 🫢",
         "weight": 0.7,
         "source": "seed_baseline"
-      }
-    ],
-    "FOOD_FRESH": [
-      {
-        "hook": "운동하는 사람 손!! 식단 나랑 같이하자 💪",
-        "weight": 0.8,
-        "source": "seed_baseline"
       },
       {
-        "hook": "요즘 장바구니 과일 물가 살벌한데 마트 반값 수준으로 풀림 🍎",
+        "hook": "요즘 러닝 많이 뛰는데 일반 운동화 신고 뛰는 사람 손? 🏃",
         "weight": 0.6,
         "source": "seed_baseline"
       },
       {
-        "hook": "오운완 후 단백질 채워둘 식단 비상식량 최저가 떴음 🍗",
+        "hook": "러닝 크루 들어가려고 가성비 런닝화 찾고 있었다면 👟",
+        "weight": 0.5,
+        "source": "seed_baseline"
+      }
+    ],
+    "FOOD_PROCESSED": [
+      {
+        "hook": "배달앱 켤 때마다 2~3만원씩 깨지는데 이럴 때 냉동실 채워둬야 함 🥟",
+        "weight": 0.7,
+        "source": "seed_baseline"
+      },
+      {
+        "hook": "쿠파스, 토스로 월300 벌기 첫날 세팅 순서",
+        "weight": 0.2,
+        "source": "@bang100_e"
+      },
+      {
+        "hook": "주말에 넷플릭스 보면서 맥주 한잔 곁들일 꿀맛 안주 찾는다면 🍺",
         "weight": 0.03,
         "source": "@my_threads_top"
-      }
-    ],
-    "DIGITAL_TECH": [
-      {
-        "hook": "I keep asking how to start with Coupang Partners, so I just give up.",
-        "weight": 1.38,
-        "source": "@goodpicknote"
       },
       {
-        "hook": "In January 2024,",
-        "weight": 1.38,
-        "source": "@jaeha.house"
-      },
-      {
-        "hook": "I met the opportunity of being a feedmaker,",
-        "weight": 1.38,
-        "source": "@jaeha.house"
-      },
-      {
-        "hook": "충전독까지 주는 무선 헤드셋인데 이 가격이면 담당자 실수인 듯 🫢",
-        "weight": 0.8,
-        "source": "seed_baseline"
-      },
-      {
-        "hook": "요즘 배그나 발로란트 할 때 사플 안 돼서 답답했던 사람? 🎧",
-        "weight": 0.7,
-        "source": "seed_baseline"
-      },
-      {
-        "hook": "Continue with Instagram",
-        "weight": 0.65,
-        "source": "@jaeha.house"
-      },
-      {
-        "hook": "Log in with username instead",
-        "weight": 0.65,
-        "source": "@jaeha.house"
-      },
-      {
-        "hook": "게임할 때 선 걸리적거리고 충전 깜빡해서 꺼진 적 다들 있지? 🎧",
-        "weight": 0.6,
-        "source": "seed_baseline"
-      },
-      {
-        "hook": "블로그로 제2인생 살고 있습니다.",
-        "weight": 0.56,
-        "source": "@jaeha.house"
-      },
-      {
-        "hook": "Only the thread account is currently operational.",
-        "weight": 0.26,
-        "source": "@bang100_e"
-      }
-    ],
-    "LIVING": [
-      {
-        "hook": "단가 계산기 두드려봤더니 마트/다이소 반값도 안 나옴 🧼",
-        "weight": 0.8,
-        "source": "seed_baseline"
-      },
-      {
-        "hook": "요즘 러닝·헬스하느라 땀 많이 날 텐데 땀냄새 싹 지우려면 이거 써야 함 🧼",
-        "weight": 0.7,
-        "source": "seed_baseline"
-      },
-      {
-        "hook": "어차피 매달 쓰는 건데 마트 가서 제값 다 주면 제일 속 쓰린 생필품 🧻",
+        "hook": "퇴근하고 밥 차리기 귀찮을 때 배달비 아끼는 치트키 🍜",
         "weight": 0.02,
         "source": "@my_threads_top"
+      },
+      {
+        "hook": "🔥 가격 내려가면 못 참지",
+        "weight": 0.02,
+        "source": "@goodpicknote"
       }
     ],
     "KIDS": [
@@ -121,21 +67,38 @@
         "source": "@goodpicknote"
       }
     ],
-    "SHOES": [
+    "FOOD_FRESH": [
       {
-        "hook": "제발 브랜드 러닝화 정가 10만원씩 다 주고 사지 마세요 🫢",
-        "weight": 0.7,
+        "hook": "운동하는 사람 손!! 식단 나랑 같이하자 💪",
+        "weight": 0.8,
         "source": "seed_baseline"
       },
       {
-        "hook": "요즘 러닝 많이 뛰는데 일반 운동화 신고 뛰는 사람 손? 🏃",
+        "hook": "요즘 장바구니 과일 물가 살벌한데 마트 반값 수준으로 풀림 🍎",
         "weight": 0.6,
         "source": "seed_baseline"
       },
       {
-        "hook": "러닝 크루 들어가려고 가성비 런닝화 찾고 있었다면 👟",
-        "weight": 0.5,
+        "hook": "오운완 후 단백질 채워둘 식단 비상식량 최저가 떴음 🍗",
+        "weight": 0.03,
+        "source": "@my_threads_top"
+      }
+    ],
+    "LIVING": [
+      {
+        "hook": "단가 계산기 두드려봤더니 마트/다이소 반값도 안 나옴 🧼",
+        "weight": 0.8,
         "source": "seed_baseline"
+      },
+      {
+        "hook": "요즘 러닝·헬스하느라 땀 많이 날 텐데 땀냄새 싹 지우려면 이거 써야 함 🧼",
+        "weight": 0.7,
+        "source": "seed_baseline"
+      },
+      {
+        "hook": "어차피 매달 쓰는 건데 마트 가서 제값 다 주면 제일 속 쓰린 생필품 🧻",
+        "weight": 0.02,
+        "source": "@my_threads_top"
       }
     ],
     "FASHION": [
@@ -150,56 +113,16 @@
         "source": "@my_threads_top"
       }
     ],
-    "GENERAL": [
+    "HOME_APPLIANCE": [
       {
-        "hook": "Translated from Korean",
-        "weight": 1.38,
-        "source": "@goodpicknote"
-      },
-      {
-        "hook": "쿠파스 잘하는 사람들은 '이슈 키워드'를 진짜 맛있게 활용한다.",
-        "weight": 1.38,
-        "source": "@bang100_e"
-      },
-      {
-        "hook": "하루에 1만 원이라도 벌고 싶다면 이렇게만 따라해라.  Translate",
-        "weight": 1.38,
-        "source": "@bang100_e"
-      },
-      {
-        "hook": "담당자가 할인 쿠폰 중복 적용 풀어둔 듯... 실시간 품절 각 ⚡",
-        "weight": 0.9,
+        "hook": "이 가격에 이 기능이면 진작 살 걸 그랬음... 가성비 종결 🔥",
+        "weight": 0.8,
         "source": "seed_baseline"
       },
       {
-        "hook": "쿠파스 일 100 넘긴 기념으로",
-        "weight": 0.71,
-        "source": "@bang100_e"
-      },
-      {
-        "hook": "알람설정 해두고 꿀통정보 선점해라.",
-        "weight": 0.71,
-        "source": "@bang100_e"
-      },
-      {
-        "hook": "스레드 최초 쿠파스로 월 50만 원",
-        "weight": 0.68,
-        "source": "@bang100_e"
-      },
-      {
-        "hook": "1,2기 전원 수익화 성공했는데",
-        "weight": 0.68,
-        "source": "@bang100_e"
-      },
-      {
-        "hook": "Something went wrong, please try again later.",
-        "weight": 0.65,
-        "source": "@jaeha.house"
-      },
-      {
-        "hook": "See what people are talking about and join the conversation.",
-        "weight": 0.65,
-        "source": "@jaeha.house"
+        "hook": "퇴근 후 집안일 시간 확 줄여주는 삶의 질 상승 가전 🏠",
+        "weight": 0.7,
+        "source": "seed_baseline"
       }
     ],
     "BEVERAGE_SNACK": [
@@ -220,7 +143,7 @@
       },
       {
         "hook": "오후 되니까 당 떨어지네.. 아이스 아메리카노 하나 때려야겠다 ☕",
-        "weight": 0.57,
+        "weight": 0.54,
         "source": "@my_threads_top"
       },
       {
@@ -229,43 +152,120 @@
         "source": "@bang100_e"
       }
     ],
-    "FOOD_PROCESSED": [
+    "BEAUTY": [
       {
-        "hook": "배달앱 켤 때마다 2~3만원씩 깨지는데 이럴 때 냉동실 채워둬야 함 🥟",
-        "weight": 0.7,
-        "source": "seed_baseline"
-      },
-      {
-        "hook": "쿠파스, 토스로 월300 벌기 첫날 세팅 순서",
-        "weight": 0.21,
-        "source": "@bang100_e"
-      },
-      {
-        "hook": "주말에 넷플릭스 보면서 맥주 한잔 곁들일 꿀맛 안주 찾는다면 🍺",
-        "weight": 0.03,
-        "source": "@my_threads_top"
-      },
-      {
-        "hook": "퇴근하고 밥 차리기 귀찮을 때 배달비 아끼는 치트키 🍜",
-        "weight": 0.02,
-        "source": "@my_threads_top"
-      },
-      {
-        "hook": "🔥 가격 내려가면 못 참지",
-        "weight": 0.02,
-        "source": "@goodpicknote"
-      }
-    ],
-    "HOME_APPLIANCE": [
-      {
-        "hook": "이 가격에 이 기능이면 진작 살 걸 그랬음... 가성비 종결 🔥",
+        "hook": "올영 세일 때도 이 가격은 안 나왔으니 정가 주지 마세요 💄",
         "weight": 0.8,
         "source": "seed_baseline"
       },
       {
-        "hook": "퇴근 후 집안일 시간 확 줄여주는 삶의 질 상승 가전 🏠",
+        "hook": "야외 러닝이나 운동하고 자외선에 지친 피부 진정시킬 타이밍 🧴",
         "weight": 0.7,
         "source": "seed_baseline"
+      }
+    ],
+    "DIGITAL_TECH": [
+      {
+        "hook": "I keep asking how to start with Coupang Partners, so I just give up.",
+        "weight": 1.31,
+        "source": "@goodpicknote"
+      },
+      {
+        "hook": "In January 2024,",
+        "weight": 1.31,
+        "source": "@jaeha.house"
+      },
+      {
+        "hook": "I met the opportunity of being a feedmaker,",
+        "weight": 1.31,
+        "source": "@jaeha.house"
+      },
+      {
+        "hook": "충전독까지 주는 무선 헤드셋인데 이 가격이면 담당자 실수인 듯 🫢",
+        "weight": 0.8,
+        "source": "seed_baseline"
+      },
+      {
+        "hook": "요즘 배그나 발로란트 할 때 사플 안 돼서 답답했던 사람? 🎧",
+        "weight": 0.7,
+        "source": "seed_baseline"
+      },
+      {
+        "hook": "Continue with Instagram",
+        "weight": 0.62,
+        "source": "@jaeha.house"
+      },
+      {
+        "hook": "Log in with username instead",
+        "weight": 0.62,
+        "source": "@jaeha.house"
+      },
+      {
+        "hook": "게임할 때 선 걸리적거리고 충전 깜빡해서 꺼진 적 다들 있지? 🎧",
+        "weight": 0.6,
+        "source": "seed_baseline"
+      },
+      {
+        "hook": "블로그로 제2인생 살고 있습니다.",
+        "weight": 0.53,
+        "source": "@jaeha.house"
+      },
+      {
+        "hook": "Only the thread account is currently operational.",
+        "weight": 0.25,
+        "source": "@bang100_e"
+      }
+    ],
+    "GENERAL": [
+      {
+        "hook": "Translated from Korean",
+        "weight": 1.31,
+        "source": "@goodpicknote"
+      },
+      {
+        "hook": "쿠파스 잘하는 사람들은 '이슈 키워드'를 진짜 맛있게 활용한다.",
+        "weight": 1.31,
+        "source": "@bang100_e"
+      },
+      {
+        "hook": "하루에 1만 원이라도 벌고 싶다면 이렇게만 따라해라.  Translate",
+        "weight": 1.31,
+        "source": "@bang100_e"
+      },
+      {
+        "hook": "담당자가 할인 쿠폰 중복 적용 풀어둔 듯... 실시간 품절 각 ⚡",
+        "weight": 0.9,
+        "source": "seed_baseline"
+      },
+      {
+        "hook": "쿠파스 일 100 넘긴 기념으로",
+        "weight": 0.68,
+        "source": "@bang100_e"
+      },
+      {
+        "hook": "알람설정 해두고 꿀통정보 선점해라.",
+        "weight": 0.68,
+        "source": "@bang100_e"
+      },
+      {
+        "hook": "스레드 최초 쿠파스로 월 50만 원",
+        "weight": 0.65,
+        "source": "@bang100_e"
+      },
+      {
+        "hook": "1,2기 전원 수익화 성공했는데",
+        "weight": 0.65,
+        "source": "@bang100_e"
+      },
+      {
+        "hook": "Something went wrong, please try again later.",
+        "weight": 0.62,
+        "source": "@jaeha.house"
+      },
+      {
+        "hook": "See what people are talking about and join the conversation.",
+        "weight": 0.62,
+        "source": "@jaeha.house"
       }
     ]
   }
